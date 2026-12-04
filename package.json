@@ -15,7 +15,7 @@
     "clsx": "^2.1.1",
     "framer-motion": "^11.18.0",
     "html-to-image": "^1.11.13",
-    "jspdf": "^2.5.2",
+    "jspdf": "^4.2.1",
     "lucide-react": "^0.469.0",
     "papaparse": "^5.4.1",
     "plotly.js-dist-min": "^2.35.3",
@@ -24,7 +24,7 @@
     "react-dom": "^19.2.6",
     "react-plotly.js": "^2.6.0",
     "tailwind-merge": "^2.6.0",
-    "xlsx": "^0.18.5"
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
@@ -45,6 +45,6 @@
     "tailwindcss": "^4.0.0",
     "typescript": "~6.0.2",
     "typescript-eslint": "^8.59.2",
-    "vite": "^8.0.12"
+    "vite": "^8.1.6"
   }
 }
